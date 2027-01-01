@@ -15,7 +15,7 @@ This is a simple card component built with Vite and React, where users can:
 
 ### Links
 
-<!-- Add live link -->
+- https://biruchenko.github.io/results-summary-component/
 
 ## My process
 

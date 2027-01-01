@@ -1,0 +1,25 @@
+:root {
+	/* === Colors === */
+	--color-white: 0, 100%, 100%;
+	--color-black: 0, 0%, 0%;
+	--color-navy-950: 224, 30%, 27%;
+	--color-navy-200: 241, 100%, 89%;
+	--color-navy-50: 221, 100%, 96%;
+	--color-blue-800: 234, 85%, 45%;
+	--color-blue-50: 234, 71%, 97%;
+	--color-yellow-400: 39, 100%, 56%;
+	--color-yellow-50: 38, 100%, 98%;
+	--color-red-400: 0, 100%, 67%;
+	--color-red-50: 0, 100%, 98%;
+	--color-green-500: 166, 100%, 37%;
+	--color-green-50: 162, 63%, 97%;
+	--color-gradient-1: 256, 71%, 46%;
+	--color-gradient-2: 241, 72%, 46%;
+	--color-gradient-3: 252, 100%, 67%;
+	--color-gradient-4: 241, 81%, 54%;
+	--gradient-1: linear-gradient(180deg, hsl(var(--color-gradient-1), 1) 0%, hsl(var(--color-gradient-2), 0) 100%);
+	--gradient-2: linear-gradient(180deg, hsl(var(--color-gradient-3)) 0%, hsl(var(--color-gradient-4)) 100%);
+
+	/* === Typography === */
+	--font-main: "Hanken Grotesk", sans-serif;
+}
